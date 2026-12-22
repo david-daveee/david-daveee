@@ -14,4 +14,7 @@ A two-pass assembler in C for a fictional computer, built for a university cours
 ### [Trace](https://github.com/david-daveee/Trace)
 An Android workout app written in Java, with offline support and English and Russian interfaces. See the repository README for features and installation.
 
-Explore the pinned repositories below for source code and project documentation.
+### [The Lighthouse](https://github.com/david-daveee/The-Lighthouse-Showcase)
+A first-person game in development built with Unity 6 and C#. The showcase includes gameplay footage and screenshots; source code and Unity project files are not included.
+
+Explore the pinned repositories below for project details and documentation.
