@@ -1,10 +1,13 @@
-## About me:
-- 👋 Hi, I’m David.
-- 👀 I’m study at Open University.
-- ❤️ I like programming
-## Projects:
-- Assembler  Project : <a href="https://github.com/david-daveee/Assembler-Project">Assembler  Project</a>
-- Unity-Game : <a href="https://play.google.com/store/apps/details?id=com.FlyingJellyFish.EscapeFromDungeon">Escape From Dungeon</a>
-<!---
+# David Nalivkin
 
---->
+Computer Science student at The Open University of Israel, interested in software development and problem-solving. My projects include work in C and Java.
+
+## Selected projects
+
+### [Assembler-Project](https://github.com/david-daveee/Assembler-Project)
+A two-pass assembler in C for a fictional computer, built for a university course. The repository includes a Makefile and example input and output files. See its README for build and usage instructions.
+
+### [Trace](https://github.com/david-daveee/Trace)
+An Android workout app written in Java, with offline support and English and Russian interfaces. See the repository README for features and installation.
+
+Explore the pinned repositories below for source code and project documentation.
