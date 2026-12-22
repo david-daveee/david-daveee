@@ -1,6 +1,10 @@
 # David Nalivkin
 
-Computer Science student at The Open University of Israel, interested in software development and problem-solving. My projects include work in C and Java.
+Computer Science student at The Open University of Israel, interested in software development and problem-solving. My projects include work in C and Java. I also have a background in electronics and hands-on troubleshooting.
+
+## Technologies
+
+C, C#, Java, JavaScript, Git and Android
 
 ## Selected projects
 
